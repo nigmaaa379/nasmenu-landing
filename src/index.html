@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>НаСмену — подработка сменами в Крыму, ДНР и ЛНР</title>
+<meta name="description" content="Смены рядом с домом в 20 городах Крыма, ДНР и ЛНР. Запись, отметка на месте и начисления в Telegram-боте, оплата по СБП.">
+<meta name="theme-color" content="#2443E3">
+<meta property="og:title" content="НаСмену — подработка сменами в Крыму, ДНР и ЛНР">
+<meta property="og:description" content="Склады, кафе, магазины, отели, стройка. Записались в Telegram — вышли — получили оплату по СБП.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M7 2h10a3 3 0 0 1 3 3v16.5l-2-1.5-2 1.5-2-1.5-2 1.5-2-1.5-2 1.5-2-1.5-2 1.5V5a3 3 0 0 1 3-3z' fill='%23FF4F8B'/%3E%3Cpath d='M8.3 11.3l2.6 2.6 4.9-5.2' fill='none' stroke='%2317181C' stroke-width='2.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<style>/*__FONTS__*/</style>
+<style>/*__CSS__*/</style>
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-tg" viewBox="0 0 24 24"><path d="M21.2 4.2 2.9 11.3c-.8.3-.8 1.4 0 1.7l4.6 1.6 1.8 5.3c.2.7 1.1.9 1.6.4l2.6-2.5 4.6 3.4c.6.4 1.4.1 1.6-.6L22.4 5.4c.2-.8-.5-1.5-1.2-1.2Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="m7.6 14.6 9.6-6.3-6.6 7.1" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M4.5 12.8 9.4 17.5 19.5 6.8" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-cut" viewBox="0 0 24 24"><circle cx="6" cy="6.5" r="2.8" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="6" cy="17.5" r="2.8" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M8.4 8.1 21 17.2M8.4 15.9 21 6.8" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></symbol>
+  <symbol id="i-mark" viewBox="0 0 24 24"><path d="M7 2h10a3 3 0 0 1 3 3v16.5l-2-1.5-2 1.5-2-1.5-2 1.5-2-1.5-2 1.5-2-1.5-2 1.5V5a3 3 0 0 1 3-3z" fill="currentColor"/><path d="M8.3 11.3l2.6 2.6 4.9-5.2" fill="none" stroke="#17181C" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
+</svg>
+
+<header class="bar on-dark" id="bar">
+  <div class="bar__in">
+    <a class="brand" href="#top" aria-label="НаСмену, в начало">
+      <svg class="brand__mark" aria-hidden="true"><use href="#i-mark"/></svg>
+      <span class="brand__name" aria-hidden="true"><span class="brand__na">на</span>смену</span>
+    </a>
+    <nav class="nav" aria-label="Разделы">
+      <span class="nav__pill" aria-hidden="true"></span>
+        <a href="#workers">Исполнителям</a>
+        <a href="#rules">Правила</a>
+        <a href="#business">Компаниям</a>
+        <a href="#cities">Города</a>
+        <a href="#faq">Вопросы</a>
+    </nav>
+    <a class="btn btn--paper btn--s bar__cta" href="__BOT_URL__" rel="noopener" aria-label="Открыть бота в Telegram">
+      <svg class="ico" aria-hidden="true"><use href="#i-tg"/></svg><span>Открыть бота</span>
+    </a>
+    <button class="bar__menu" type="button" aria-expanded="false" aria-controls="menu" aria-label="Меню">
+      <i></i><i></i>
+    </button>
+  </div>
+  <div class="menu" id="menu" hidden>
+    <nav aria-label="Разделы, меню">
+        <a class="menu__link" href="#workers"><span>01</span>Исполнителям</a>
+        <a class="menu__link" href="#rules"><span>02</span>Правила</a>
+        <a class="menu__link" href="#business"><span>03</span>Компаниям</a>
+        <a class="menu__link" href="#cities"><span>04</span>Города</a>
+        <a class="menu__link" href="#faq"><span>05</span>Вопросы</a>
+    </nav>
+    <a class="btn btn--paper btn--wide" href="__BOT_URL__" rel="noopener">
+      <svg class="ico" aria-hidden="true"><use href="#i-tg"/></svg><span>Найти смену в&nbsp;Telegram</span>
+    </a>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero on-dark" id="top" aria-labelledby="hero-title">
+    <div class="wrap hero__in">
+      <div class="hero__text">
+        <p class="meta">Сменная подработка · бот в&nbsp;Telegram<br>20&nbsp;городов Крыма, ДНР и&nbsp;ЛНР</p>
+        <h1 id="hero-title" class="h-hero">Смены рядом с&nbsp;домом. Оплата по&nbsp;СБП.</h1>
+        <p class="lead">Склады, кафе, магазины, отели, стройка и&nbsp;сезонные работы. Без&nbsp;приложения и&nbsp;собеседований: записались в&nbsp;Telegram, вышли на&nbsp;смену, получили деньги.</p>
+        <div class="act">
+          <a class="btn btn--paper" href="__BOT_URL__" rel="noopener" id="hero-cta">
+            <svg class="ico" aria-hidden="true"><use href="#i-tg"/></svg><span>Найти смену</span>
+          </a>
+          <a class="btn btn--ghost" href="#business">Я работодатель</a>
+        </div>
+        <div class="hero__foot">
+          <figure class="qr qr--bare" aria-label="QR-код со ссылкой на бота">
+            <div class="qr__code" data-qr></div>
+          </figure>
+          <p class="note">Для исполнителей бесплатно. Нужен только Telegram.<span class="note__qr"> Наведите камеру телефона на&nbsp;код, и&nbsp;бот откроется в&nbsp;Telegram.</span></p>
+        </div>
+      </div>
+
+      <div class="stage" data-stage>
+        <div class="stage__box">
+          <canvas class="stage__gl" aria-hidden="true"></canvas>
+          <div class="ticket" aria-label="Пример смены в боте">
+        <div class="r-title r-title--small"><span>Пример смены</span></div>
+        <p class="pl"><b>Сборщик заказов · склад</b></p>
+        <p class="pl soft">Симферополь, ул. Киевская, 1</p>
+        <p class="pl row"><span>Вт 02.06 · 09:00–17:00</span><i class="lead-dots"></i><span>8 ч</span></p>
+        <div class="cut cut--thin" aria-hidden="true"></div>
+        <p class="pl row"><span>Запись в боте</span><i class="lead-dots"></i><span>01.06 18:40</span></p>
+        <p class="pl row"><span>Напоминание</span><i class="lead-dots"></i><span>07:00</span></p>
+        <p class="pl row"><span>Я на месте · 128 м</span><i class="lead-dots"></i><span>08:52</span><svg class="tick" aria-label="выполнено"><use href="#i-check"/></svg></p>
+        <p class="pl row"><span>Смена завершена</span><i class="lead-dots"></i><span>17:04</span><svg class="tick" aria-label="выполнено"><use href="#i-check"/></svg></p>
+        <p class="pl row"><span>Подтверждено компанией</span><i class="lead-dots"></i><span>17:10</span><svg class="tick" aria-label="выполнено"><use href="#i-check"/></svg></p>
+        <div class="dbl" aria-hidden="true"></div>
+        <p class="pl total"><span class="mark">К&nbsp;выплате</span><span class="mark">2&nbsp;500&nbsp;₽</span></p>
+        <p class="pl soft">СБП · на номер из профиля, банк выбираете сами</p>
+        <p class="pl fine">Пример. Оплату и время смены задаёт работодатель.</p>
+      </div>
+        </div>
+        <div class="stage__bar">
+          <p class="stage__note">Пример смены. Оплату и&nbsp;время задаёт работодатель.</p>
+          <button class="chip" type="button" data-next hidden>
+            <svg class="ico" aria-hidden="true"><use href="#i-cut"/></svg><span>Другой пример</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="sheet">
+    <section class="sec wrap" id="workers" aria-labelledby="workers-title">
+      <h2 class="h-sec" id="workers-title"><span>Как это работает</span></h2>
+      <ol class="steps">
+        <li>
+          <h3>Регистрация</h3>
+          <p>Имя, дата рождения, телефон одной кнопкой, город и&nbsp;ИНН. Работать можно с&nbsp;18&nbsp;лет.</p>
+        </li>
+        <li>
+          <h3>Выбор смены</h3>
+          <p>Смены вашего города по видам работы. В&nbsp;карточке есть оплата, время, адрес на&nbsp;карте и&nbsp;рейтинг компании. Записаться можно одной кнопкой.</p>
+        </li>
+        <li>
+          <h3>Выход</h3>
+          <p>За&nbsp;2&nbsp;часа бот напомнит о&nbsp;смене. На&nbsp;месте нажмите «Я&nbsp;на&nbsp;месте»: геопозиция в&nbsp;пределах 300&nbsp;м от&nbsp;адреса или код от&nbsp;работодателя.</p>
+        </li>
+        <li>
+          <h3>Подтверждение</h3>
+          <p>После работы нажмите «Завершить смену», и&nbsp;компания её подтвердит. Если она молчит сутки, смена подтверждается автоматически.</p>
+        </li>
+        <li>
+          <h3>Выплата</h3>
+          <p>Начисление видно в&nbsp;разделе «Заработок». Деньги переводим по&nbsp;СБП на&nbsp;ваш номер, номер карты не&nbsp;нужен.</p>
+        </li>
+      </ol>
+    </section>
+
+    <div class="wrap"><div class="cut" aria-hidden="true"></div></div>
+
+    <section class="sec wrap split" id="rules" aria-labelledby="rules-title">
+      <div class="split__side">
+        <h2 class="h-sec" id="rules-title"><span>Правила</span></h2>
+        <p class="sub">Одинаковые для всех и&nbsp;известны заранее.</p>
+      </div>
+      <dl class="rules">
+        <div class="row"><dt>Бесплатная отмена</dt><i class="lead-dots"></i><dd>за&nbsp;12&nbsp;ч до&nbsp;начала</dd></div>
+        <div class="row"><dt>Поздняя отмена или невыход</dt><i class="lead-dots"></i><dd>штраф</dd></div>
+        <div class="row"><dt>Три штрафа</dt><i class="lead-dots"></i><dd>блокировка</dd></div>
+        <div class="row"><dt>Отметка прихода</dt><i class="lead-dots"></i><dd>от&nbsp;−30 до&nbsp;+60&nbsp;мин</dd></div>
+        <div class="row"><dt>Радиус геоотметки</dt><i class="lead-dots"></i><dd>300&nbsp;м</dd></div>
+        <div class="row"><dt>Оплата</dt><i class="lead-dots"></i><dd>за&nbsp;подтверждённую смену</dd></div>
+        <div class="row"><dt>Оценки после смены</dt><i class="lead-dots"></i><dd>1–5, обе стороны</dd></div>
+        <div class="row"><dt>Компании</dt><i class="lead-dots"></i><dd>проверены вручную</dd></div>
+      </dl>
+    </section>
+  </div>
+
+  <section class="band on-dark" id="business" aria-labelledby="business-title">
+    <div class="wrap split sec">
+      <div class="split__side">
+        <h2 class="h-sec" id="business-title"><span>Компаниям</span></h2>
+        <p class="h-sub">Люди на&nbsp;смену без кадрового агентства.</p>
+        <p class="cats"><b>Виды работ:</b> склад и&nbsp;сборка заказов, кафе и&nbsp;рестораны, магазины, отели, клининг, стройка, сельское хозяйство, промо и&nbsp;мероприятия, доставка.</p>
+        <a class="btn btn--paper" href="__BOT_URL__" rel="noopener" id="biz-cta">
+          <svg class="ico" aria-hidden="true"><use href="#i-tg"/></svg><span>Разместить смену</span>
+        </a>
+      </div>
+      <ol class="steps steps--list">
+        <li>
+          <h3>Заявка</h3>
+          <p>Название, ИНН, контактное лицо и&nbsp;телефон. Каждую компанию проверяем вручную, обычно в&nbsp;течение дня.</p>
+        </li>
+        <li>
+          <h3>Смена</h3>
+          <p>Что делать, дата и&nbsp;время, оплата, сколько нужно людей, адрес и&nbsp;точка на&nbsp;карте.</p>
+        </li>
+        <li>
+          <h3>Отклик</h3>
+          <p>Исполнители вашего города сразу получают уведомление и&nbsp;записываются сами. Запись закрывается, когда набран состав.</p>
+        </li>
+        <li>
+          <h3>Контроль</h3>
+          <p>Список записавшихся с&nbsp;рейтингом и&nbsp;телефоном, отметки прихода в&nbsp;реальном времени, код для отметки без геопозиции.</p>
+        </li>
+        <li>
+          <h3>Итог</h3>
+          <p>Подтверждаете смену одной кнопкой и&nbsp;оцениваете исполнителя. За&nbsp;невыход исполнитель получает штраф.</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <div class="sheet">
+    <section class="sec wrap split" id="cities" aria-labelledby="cities-title">
+      <div class="split__side">
+        <h2 class="h-sec" id="cities-title"><span>Города</span></h2>
+        <p class="sub">Смены публикуются в&nbsp;пределах 40&nbsp;км от&nbsp;города.</p>
+      </div>
+      <div class="cities">
+        <div>
+          <h3>Крым <small>8</small></h3>
+          <ul><li>Симферополь</li><li>Севастополь</li><li>Ялта</li><li>Евпатория</li><li>Феодосия</li><li>Керчь</li><li>Алушта</li><li>Судак</li></ul>
+        </div>
+        <div>
+          <h3>ДНР <small>6</small></h3>
+          <ul><li>Донецк</li><li>Мариуполь</li><li>Макеевка</li><li>Горловка</li><li>Енакиево</li><li>Харцызск</li></ul>
+        </div>
+        <div>
+          <h3>ЛНР <small>6</small></h3>
+          <ul><li>Луганск</li><li>Алчевск</li><li>Северодонецк</li><li>Лисичанск</li><li>Стаханов</li><li>Краснодон</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="wrap"><div class="cut" aria-hidden="true"></div></div>
+
+    <section class="sec wrap split" id="faq" aria-labelledby="faq-title">
+      <div class="split__side split__side--stick">
+        <h2 class="h-sec" id="faq-title"><span>Вопросы</span></h2>
+      </div>
+      <div class="faq">
+        <details>
+          <summary>Нужно ли что-то скачивать?</summary>
+          <p>Нет. Сервис целиком работает в&nbsp;Telegram-боте: откройте его по&nbsp;кнопке или QR-коду и&nbsp;нажмите «Старт».</p>
+        </details>
+        <details>
+          <summary>Как приходят деньги?</summary>
+          <p>Когда компания подтверждает смену, начисление появляется в&nbsp;разделе «Заработок». Перевод идёт по&nbsp;СБП на&nbsp;номер телефона из&nbsp;профиля, банк указываете сами. Когда деньги отправлены, бот пришлёт уведомление.</p>
+        </details>
+        <details>
+          <summary>Что, если я не смогу выйти?</summary>
+          <p>Отмените запись в&nbsp;«Моих сменах» не&nbsp;позже чем за&nbsp;12&nbsp;часов до&nbsp;начала, и&nbsp;последствий не&nbsp;будет. За&nbsp;позднюю отмену или невыход начисляется штраф, после трёх штрафов аккаунт блокируется.</p>
+        </details>
+        <details>
+          <summary>Почему нужна геопозиция?</summary>
+          <p>Она подтверждает, что вы пришли на&nbsp;объект, и&nbsp;защищает вашу оплату. Геопозицию запрашиваем только при отметке; пересланные точки не&nbsp;принимаются. Если связь подводит, попросите у&nbsp;работодателя 4-значный код.</p>
+        </details>
+        <details>
+          <summary>Какие данные вы храните?</summary>
+          <p>Только нужное для работы и&nbsp;выплат: имя, дату рождения, телефон, город и&nbsp;ИНН, и&nbsp;только с&nbsp;вашего согласия. Номера карт не&nbsp;храним. Команда /delete_me удаляет персональные данные из&nbsp;профиля.</p>
+        </details>
+      </div>
+    </section>
+  </div>
+
+  <section class="end on-dark" aria-labelledby="end-title">
+    <div class="wrap end__in">
+      <h2 class="h-hero h-end" id="end-title">Спасибо! Выходите на&nbsp;смену.</h2>
+      <div class="end__act">
+        <a class="btn btn--paper" href="__BOT_URL__" rel="noopener" id="end-cta">
+          <svg class="ico" aria-hidden="true"><use href="#i-tg"/></svg><span>Открыть бота в&nbsp;Telegram</span>
+        </a>
+        <figure class="qr" aria-label="QR-код со ссылкой на бота">
+          <div class="qr__code" data-qr></div>
+          <figcaption>Или отсканируйте</figcaption>
+        </figure>
+      </div>
+    </div>
+    <div class="wrap foot">
+      <p>НаСмену · Крым · ДНР · ЛНР</p>
+      <p>Сервис работает в&nbsp;Telegram</p>
+    </div>
+  </section>
+</main>
+
+<div class="dock" id="dock">
+  <a class="btn btn--ink btn--wide" href="__BOT_URL__" rel="noopener" tabindex="-1">
+    <svg class="ico" aria-hidden="true"><use href="#i-tg"/></svg><span>Найти смену в&nbsp;Telegram</span>
+  </a>
+</div>
+
+<script>/*__QRLIB__*/</script>
+<script>/*__JS__*/</script>
+<script>/*__SCENE__*/</script>
+</body>
+</html>
