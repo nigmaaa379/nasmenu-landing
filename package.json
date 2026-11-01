@@ -1,0 +1,14 @@
+{
+  "name": "nasmenu-landing",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Лендинг НаСмену: один HTML-файл с 3D-сценой на three.js",
+  "scripts": {
+    "build": "python3 build.py"
+  },
+  "devDependencies": {
+    "esbuild": "0.25.0",
+    "qrcode-generator": "1.4.4",
+    "three": "0.187.0"
+  }
+}
