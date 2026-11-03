@@ -253,6 +253,7 @@ svg.ico { width: 1.25em; height: 1.25em; flex: none; }
 .h-sub { font-weight: 800; font-stretch: 75%; font-size: clamp(24px, 1rem + 1.7vw, 42px); line-height: 1.04; letter-spacing: -.02em; text-transform: uppercase; max-width: 17ch; margin-bottom: 22px; text-wrap: balance; }
 .cats { font-size: 14.5px; color: rgba(245, 246, 243, .8); margin-bottom: 28px; max-width: 52ch; }
 .cats b { color: var(--paper); }
+.cats + .cats { margin-top: -16px; }
 
 /* ---- Города ---- */
 .cities { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px clamp(12px, 3vw, 56px); }
@@ -302,6 +303,36 @@ svg.ico { width: 1.25em; height: 1.25em; flex: none; }
 }
 .dock .btn { box-shadow: 0 10px 26px -6px rgba(0, 0, 0, .45); }
 .dock.is-on { transform: none; }
+
+/* ---- Тарифы ---- */
+.pricing__lead { display: grid; gap: 14px; margin-bottom: clamp(30px, 4vw, 56px); }
+.pricing__lead .h-sub { max-width: 24ch; margin-bottom: 0; }
+.pricing__lead .sub { max-width: 64ch; }
+.plans { display: grid; gap: 18px; }
+.plan { display: flex; flex-direction: column; padding: 22px 20px 18px; border: 2.5px solid var(--ink); border-radius: 6px; }
+.plan .r-title { font-size: 15px; }
+.plan__price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.plan__price b { font-weight: 800; font-stretch: 75%; font-size: clamp(34px, 1rem + 2.2vw, 54px); line-height: 1.05; letter-spacing: -.02em; white-space: nowrap; }
+.plan__price span { font-size: 13px; color: var(--ink-soft); }
+.plan__for { margin-top: 6px; font-size: 13.5px; color: var(--ink-soft); }
+.plan__rows .row { padding: 6px 0; }
+.plan__rows dt { min-width: 0; }
+.plan__rows dd { font-weight: 700; }
+.pricing__more { display: grid; gap: 34px; margin-top: clamp(40px, 5vw, 72px); }
+.ticks li { position: relative; padding: 0 0 10px 26px; max-width: 56ch; text-wrap: pretty; }
+.ticks li::before { content: ""; position: absolute; left: 2px; top: .45em; width: 10px; height: 10px; background: var(--pink); border: 2px solid var(--ink); border-radius: 2px; }
+.calc { padding: 20px 20px 16px; border: 2px dashed rgba(23, 24, 28, .55); border-radius: 6px; align-self: start; }
+.calc .r-title { margin-bottom: 8px; }
+.calc .total { font-size: 24px; margin: 6px 0 2px; }
+@media (max-width: 560px) {
+  .plan__rows .row { flex-wrap: wrap; justify-content: space-between; column-gap: 12px; }
+  .plan__rows dd { margin-left: auto; }
+}
+@media (min-width: 960px) {
+  .plans { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 2vw, 32px); }
+  .pricing__lead { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: clamp(40px, 6vw, 128px); align-items: end; }
+  .pricing__more { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: clamp(24px, 3vw, 56px); }
+}
 
 /* ---- Адаптив ---- */
 @media (max-width: 379px) {
