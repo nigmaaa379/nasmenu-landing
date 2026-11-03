@@ -266,6 +266,7 @@ svg.ico { width: 1.25em; height: 1.25em; flex: none; }
 .h-sub { font-weight: 800; font-stretch: 75%; font-size: clamp(24px, 1rem + 1.7vw, 42px); line-height: 1.04; letter-spacing: -.02em; text-transform: uppercase; max-width: 17ch; margin-bottom: 22px; text-wrap: balance; }
 .cats { font-size: 14.5px; color: rgba(245, 246, 243, .8); margin-bottom: 28px; max-width: 52ch; }
 .cats b { color: var(--paper); }
+.cats + .cats { margin-top: -16px; }
 
 /* ---- Города ---- */
 .cities { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px clamp(12px, 3vw, 56px); }
@@ -315,6 +316,36 @@ svg.ico { width: 1.25em; height: 1.25em; flex: none; }
 }
 .dock .btn { box-shadow: 0 10px 26px -6px rgba(0, 0, 0, .45); }
 .dock.is-on { transform: none; }
+
+/* ---- Тарифы ---- */
+.pricing__lead { display: grid; gap: 14px; margin-bottom: clamp(30px, 4vw, 56px); }
+.pricing__lead .h-sub { max-width: 24ch; margin-bottom: 0; }
+.pricing__lead .sub { max-width: 64ch; }
+.plans { display: grid; gap: 18px; }
+.plan { display: flex; flex-direction: column; padding: 22px 20px 18px; border: 2.5px solid var(--ink); border-radius: 6px; }
+.plan .r-title { font-size: 15px; }
+.plan__price { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+.plan__price b { font-weight: 800; font-stretch: 75%; font-size: clamp(34px, 1rem + 2.2vw, 54px); line-height: 1.05; letter-spacing: -.02em; white-space: nowrap; }
+.plan__price span { font-size: 13px; color: var(--ink-soft); }
+.plan__for { margin-top: 6px; font-size: 13.5px; color: var(--ink-soft); }
+.plan__rows .row { padding: 6px 0; }
+.plan__rows dt { min-width: 0; }
+.plan__rows dd { font-weight: 700; }
+.pricing__more { display: grid; gap: 34px; margin-top: clamp(40px, 5vw, 72px); }
+.ticks li { position: relative; padding: 0 0 10px 26px; max-width: 56ch; text-wrap: pretty; }
+.ticks li::before { content: ""; position: absolute; left: 2px; top: .45em; width: 10px; height: 10px; background: var(--pink); border: 2px solid var(--ink); border-radius: 2px; }
+.calc { padding: 20px 20px 16px; border: 2px dashed rgba(23, 24, 28, .55); border-radius: 6px; align-self: start; }
+.calc .r-title { margin-bottom: 8px; }
+.calc .total { font-size: 24px; margin: 6px 0 2px; }
+@media (max-width: 560px) {
+  .plan__rows .row { flex-wrap: wrap; justify-content: space-between; column-gap: 12px; }
+  .plan__rows dd { margin-left: auto; }
+}
+@media (min-width: 960px) {
+  .plans { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(16px, 2vw, 32px); }
+  .pricing__lead { grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); column-gap: clamp(40px, 6vw, 128px); align-items: end; }
+  .pricing__more { grid-template-columns: repeat(3, minmax(0, 1fr)); column-gap: clamp(24px, 3vw, 56px); }
+}
 
 /* ---- Адаптив ---- */
 @media (max-width: 379px) {
@@ -397,6 +428,7 @@ svg.ico { width: 1.25em; height: 1.25em; flex: none; }
         <a href="#workers">Исполнителям</a>
         <a href="#rules">Правила</a>
         <a href="#business">Компаниям</a>
+        <a href="#pricing">Тарифы</a>
         <a href="#cities">Города</a>
         <a href="#faq">Вопросы</a>
     </nav>
@@ -412,8 +444,9 @@ svg.ico { width: 1.25em; height: 1.25em; flex: none; }
         <a class="menu__link" href="#workers"><span>01</span>Исполнителям</a>
         <a class="menu__link" href="#rules"><span>02</span>Правила</a>
         <a class="menu__link" href="#business"><span>03</span>Компаниям</a>
-        <a class="menu__link" href="#cities"><span>04</span>Города</a>
-        <a class="menu__link" href="#faq"><span>05</span>Вопросы</a>
+        <a class="menu__link" href="#pricing"><span>04</span>Тарифы</a>
+        <a class="menu__link" href="#cities"><span>05</span>Города</a>
+        <a class="menu__link" href="#faq"><span>06</span>Вопросы</a>
     </nav>
     <a class="btn btn--paper btn--wide" href="https://t.me/nasmenu_bot" rel="noopener">
       <svg class="ico" aria-hidden="true"><use href="#i-tg"/></svg><span>Найти смену в&nbsp;Telegram</span>
@@ -494,7 +527,7 @@ svg.ico { width: 1.25em; height: 1.25em; flex: none; }
         </li>
         <li>
           <h3>Выплата</h3>
-          <p>Начисление видно в&nbsp;разделе «Заработок». Деньги переводим по&nbsp;СБП на&nbsp;ваш номер, номер карты не&nbsp;нужен.</p>
+          <p>Начисление видно в&nbsp;разделе «Заработок». Через 24&nbsp;часа переводим деньги по&nbsp;СБП на&nbsp;ваш номер, номер карты не&nbsp;нужен. Нужно сразу&nbsp;— «Получить сейчас» за&nbsp;1&nbsp;%, «Надёжным» бесплатно.</p>
         </li>
       </ol>
     </section>
@@ -513,6 +546,8 @@ svg.ico { width: 1.25em; height: 1.25em; flex: none; }
         <div class="row"><dt>Отметка прихода</dt><i class="lead-dots"></i><dd>от&nbsp;−30 до&nbsp;+60&nbsp;мин</dd></div>
         <div class="row"><dt>Радиус геоотметки</dt><i class="lead-dots"></i><dd>300&nbsp;м</dd></div>
         <div class="row"><dt>Оплата</dt><i class="lead-dots"></i><dd>за&nbsp;подтверждённую смену</dd></div>
+        <div class="row"><dt>Выплата по&nbsp;СБП</dt><i class="lead-dots"></i><dd>через 24&nbsp;ч, бесплатно</dd></div>
+        <div class="row"><dt>Мгновенная выплата</dt><i class="lead-dots"></i><dd>1&nbsp;%, «Надёжным» 0&nbsp;₽</dd></div>
         <div class="row"><dt>Оценки после смены</dt><i class="lead-dots"></i><dd>1–5, обе стороны</dd></div>
         <div class="row"><dt>Компании</dt><i class="lead-dots"></i><dd>проверены вручную</dd></div>
       </dl>
@@ -525,6 +560,7 @@ svg.ico { width: 1.25em; height: 1.25em; flex: none; }
         <h2 class="h-sec" id="business-title"><span>Компаниям</span></h2>
         <p class="h-sub">Люди на&nbsp;смену без кадрового агентства.</p>
         <p class="cats"><b>Виды работ:</b> склад и&nbsp;сборка заказов, кафе и&nbsp;рестораны, магазины, отели, клининг, стройка, сельское хозяйство, промо и&nbsp;мероприятия, доставка.</p>
+        <p class="cats"><b>Цена:</b> комиссия от&nbsp;2&nbsp;% сверх оплаты смены, без абонплаты на&nbsp;тарифе «Старт». <a href="#pricing">Все тарифы</a></p>
         <a class="btn btn--paper" href="https://t.me/nasmenu_bot" rel="noopener" id="biz-cta">
           <svg class="ico" aria-hidden="true"><use href="#i-tg"/></svg><span>Разместить смену</span>
         </a>
@@ -540,21 +576,100 @@ svg.ico { width: 1.25em; height: 1.25em; flex: none; }
         </li>
         <li>
           <h3>Отклик</h3>
-          <p>Исполнители вашего города сразу получают уведомление и&nbsp;записываются сами. Запись закрывается, когда набран состав.</p>
+          <p>Исполнители вашего города получают уведомление и&nbsp;записываются сами, «Надёжные»&nbsp;— на&nbsp;15&nbsp;минут раньше остальных. Запись закрывается, когда набран состав.</p>
         </li>
         <li>
           <h3>Контроль</h3>
-          <p>Список записавшихся с&nbsp;рейтингом и&nbsp;телефоном, отметки прихода в&nbsp;реальном времени, код для отметки без геопозиции.</p>
+          <p>Список записавшихся с&nbsp;рейтингом и&nbsp;уровнем, отметки прихода в&nbsp;реальном времени, код для отметки без геопозиции. Телефон нового исполнителя открывается за&nbsp;2&nbsp;часа до&nbsp;смены.</p>
         </li>
         <li>
           <h3>Итог</h3>
-          <p>Подтверждаете смену одной кнопкой и&nbsp;оцениваете исполнителя. За&nbsp;невыход исполнитель получает штраф.</p>
+          <p>Подтверждаете смену одной кнопкой и&nbsp;оцениваете исполнителя. После трёх смен он&nbsp;попадает в&nbsp;вашу команду, и&nbsp;комиссия за&nbsp;него снижается. За&nbsp;невыход исполнитель получает штраф, а&nbsp;с&nbsp;гарантией выхода вы&nbsp;получаете замену или возврат денег.</p>
         </li>
       </ol>
     </div>
   </section>
 
   <div class="sheet">
+    <section class="sec wrap" id="pricing" aria-labelledby="pricing-title">
+      <h2 class="h-sec" id="pricing-title"><span>Тарифы</span></h2>
+      <div class="pricing__lead">
+        <p class="h-sub">Платите за&nbsp;вышедших людей, а&nbsp;не&nbsp;за&nbsp;отклики.</p>
+        <p class="sub">Комиссия считается от&nbsp;оплаты смены и&nbsp;идёт сверху: исполнитель получает всю сумму. Для исполнителей сервис бесплатный. Цены без НДС, НДС 22&nbsp;% начисляется на&nbsp;комиссию и&nbsp;подписку.</p>
+      </div>
+      <div class="plans">
+        <article class="plan" aria-labelledby="plan-start">
+          <h3 class="r-title" id="plan-start">Старт</h3>
+          <p class="plan__price"><b>0&nbsp;₽</b><span>в&nbsp;месяц</span></p>
+          <p class="plan__for">Разовые смены, одна точка</p>
+          <div class="dbl" aria-hidden="true"></div>
+          <dl class="plan__rows">
+            <div class="row"><dt>Новый исполнитель</dt><i class="lead-dots"></i><dd>15&nbsp;%</dd></div>
+            <div class="row"><dt>Своя команда</dt><i class="lead-dots"></i><dd>6&nbsp;%</dd></div>
+            <div class="row"><dt>Гарантия выхода</dt><i class="lead-dots"></i><dd>+5&nbsp;%</dd></div>
+            <div class="row"><dt>Перевод в&nbsp;штат</dt><i class="lead-dots"></i><dd>15&nbsp;000&nbsp;₽</dd></div>
+          </dl>
+        </article>
+        <article class="plan" aria-labelledby="plan-business">
+          <h3 class="r-title" id="plan-business">Бизнес</h3>
+          <p class="plan__price"><b>4&nbsp;900&nbsp;₽</b><span>в&nbsp;месяц за&nbsp;точку</span></p>
+          <p class="plan__for">От&nbsp;~55 смен в&nbsp;месяц, до&nbsp;20&nbsp;точек</p>
+          <div class="dbl" aria-hidden="true"></div>
+          <dl class="plan__rows">
+            <div class="row"><dt>Новый исполнитель</dt><i class="lead-dots"></i><dd>12&nbsp;%</dd></div>
+            <div class="row"><dt>Своя команда</dt><i class="lead-dots"></i><dd>3&nbsp;%</dd></div>
+            <div class="row"><dt>Гарантия выхода</dt><i class="lead-dots"></i><dd>+3&nbsp;%</dd></div>
+            <div class="row"><dt>Перевод в&nbsp;штат</dt><i class="lead-dots"></i><dd>10&nbsp;000&nbsp;₽</dd></div>
+          </dl>
+        </article>
+        <article class="plan" aria-labelledby="plan-network">
+          <h3 class="r-title" id="plan-network">Сеть</h3>
+          <p class="plan__price"><b>14&nbsp;900&nbsp;₽</b><span>в&nbsp;месяц</span></p>
+          <p class="plan__for">Сети и&nbsp;склады, до&nbsp;5&nbsp;точек</p>
+          <div class="dbl" aria-hidden="true"></div>
+          <dl class="plan__rows">
+            <div class="row"><dt>Новый исполнитель</dt><i class="lead-dots"></i><dd>10&nbsp;%</dd></div>
+            <div class="row"><dt>Своя команда</dt><i class="lead-dots"></i><dd>2&nbsp;%</dd></div>
+            <div class="row"><dt>Гарантия выхода</dt><i class="lead-dots"></i><dd>включена</dd></div>
+            <div class="row"><dt>Перевод в&nbsp;штат</dt><i class="lead-dots"></i><dd>0&nbsp;₽</dd></div>
+          </dl>
+        </article>
+      </div>
+
+      <div class="pricing__more">
+        <div>
+          <h3 class="r-title">Своя команда</h3>
+          <ul class="ticks">
+            <li>Первые 3&nbsp;смены с&nbsp;новым исполнителем идут по&nbsp;ставке «Новый исполнитель», с&nbsp;четвёртой&nbsp;— по&nbsp;ставке своей команды.</li>
+            <li>Пригласили своих людей по&nbsp;коду компании&nbsp;— ставка команды с&nbsp;первой смены.</li>
+            <li>Смену можно открыть только для своей команды.</li>
+            <li>Перевод в&nbsp;штат бесплатный, если исполнитель отработал у&nbsp;вас 300&nbsp;часов.</li>
+          </ul>
+        </div>
+        <div>
+          <h3 class="r-title">Опции к&nbsp;смене</h3>
+          <dl class="plan__rows">
+            <div class="row"><dt>Гарантия выхода</dt><i class="lead-dots"></i><dd>по&nbsp;тарифу</dd></div>
+            <div class="row"><dt>Срочно</dt><i class="lead-dots"></i><dd>199&nbsp;₽</dd></div>
+            <div class="row"><dt>Страховка на&nbsp;смене</dt><i class="lead-dots"></i><dd>29&nbsp;₽/чел.</dd></div>
+          </dl>
+          <p class="fine">Гарантия: если исполнитель не&nbsp;вышел, найдём замену или вернём деньги. «Срочно»: смена поднимается в&nbsp;ленте, уведомления уходят сразу. Страховка от&nbsp;несчастного случая оформляется на&nbsp;каждого исполнителя смены.</p>
+        </div>
+        <figure class="calc" aria-labelledby="calc-title">
+          <h3 class="r-title" id="calc-title">Пример</h3>
+          <p class="pl soft">«Старт», 2&nbsp;человека по&nbsp;2&nbsp;500&nbsp;₽</p>
+          <div class="cut--thin" aria-hidden="true"></div>
+          <p class="pl row"><span>Оплата исполнителям</span><i class="lead-dots"></i><span>5&nbsp;000&nbsp;₽</span></p>
+          <p class="pl row"><span>Комиссия 15&nbsp;% + НДС</span><i class="lead-dots"></i><span>915&nbsp;₽</span></p>
+          <p class="total"><span>Итого</span><span>5&nbsp;915&nbsp;₽</span></p>
+          <div class="cut--thin" aria-hidden="true"></div>
+          <p class="pl row"><span>Своя команда, 6&nbsp;%</span><i class="lead-dots"></i><span>5&nbsp;366&nbsp;₽</span></p>
+        </figure>
+      </div>
+    </section>
+
+    <div class="wrap"><div class="cut" aria-hidden="true"></div></div>
+
     <section class="sec wrap split" id="cities" aria-labelledby="cities-title">
       <div class="split__side">
         <h2 class="h-sec" id="cities-title"><span>Города</span></h2>
@@ -590,6 +705,14 @@ svg.ico { width: 1.25em; height: 1.25em; flex: none; }
         <details>
           <summary>Как приходят деньги?</summary>
           <p>Когда компания подтверждает смену, начисление появляется в&nbsp;разделе «Заработок». Перевод идёт по&nbsp;СБП на&nbsp;номер телефона из&nbsp;профиля, банк указываете сами. Когда деньги отправлены, бот пришлёт уведомление.</p>
+        </details>
+        <details>
+          <summary>Сколько стоит сервис?</summary>
+          <p>Исполнителям&nbsp;— бесплатно. Выплата по&nbsp;СБП через 24&nbsp;часа ничего не&nbsp;стоит, мгновенная&nbsp;— 1&nbsp;% от&nbsp;суммы, а&nbsp;для «Надёжных» бесплатна. «Надёжный»&nbsp;— это от&nbsp;10&nbsp;смен, рейтинг от&nbsp;4,7 и&nbsp;60&nbsp;дней без невыходов и&nbsp;поздних отмен. Компании платят комиссию по&nbsp;тарифу, подробнее в&nbsp;разделе «Тарифы».</p>
+        </details>
+        <details>
+          <summary>Что такое «своя команда»?</summary>
+          <p>Это исполнители, которые уже отработали у&nbsp;компании три смены или вступили по&nbsp;её коду. Комиссия за&nbsp;их смены вв&nbsp;2–5 раз нижеnbsp;2,5–5 раз ниже, а&nbsp;компания может публиковать смены только для них. Договариваться о&nbsp;сменах в&nbsp;обход сервиса нельзя: это нарушает оферту.</p>
         </details>
         <details>
           <summary>Что, если я не смогу выйти?</summary>
